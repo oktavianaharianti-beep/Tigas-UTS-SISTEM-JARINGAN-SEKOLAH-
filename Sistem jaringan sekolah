@@ -1,0 +1,168 @@
+
+#include <iostream>
+using namespace std;
+
+// =================================
+// PROGRAM TURUNAN 1
+// DATA PERANGKAT JARINGAN
+// =================================
+
+void dataPerangkat() {
+    int pilihan;
+
+    do {
+        cout << "\n==================================" << endl;
+        cout << "     DATA PERANGKAT JARINGAN" << endl;
+        cout << "==================================" << endl;
+        cout << "1. Input Data Komputer (PC)" << endl;
+        cout << "2. Input Data Switch" << endl;
+        cout << "3. Input Data Router" << endl;
+        cout << "4. Input Data Kabel LAN" << endl;
+        cout << "5. Kembali ke Menu Utama" << endl;
+        cout << "Pilih Menu: ";
+        cin >> pilihan;
+
+        switch (pilihan) {
+            case 1: {
+                int jumlah;
+                cout << "Masukkan jumlah komputer: ";
+                cin >> jumlah;
+                cout << "Jumlah komputer: " << jumlah << endl;
+                break;
+            }
+            case 2: {
+                int jumlah;
+                cout << "Masukkan jumlah switch: ";
+                cin >> jumlah;
+                cout << "Jumlah switch: " << jumlah << endl;
+                break;
+            }
+            case 3: {
+                int jumlah;
+                cout << "Masukkan jumlah router: ";
+                cin >> jumlah;
+                cout << "Jumlah router: " << jumlah << endl;
+                break;
+            }
+            case 4: {
+                int jumlah;
+                cout << "Masukkan jumlah kabel LAN: ";
+                cin >> jumlah;
+                cout << "Jumlah kabel LAN: " << jumlah << endl;
+                break;
+            }
+            case 5:
+                cout << "Kembali ke menu utama..." << endl;
+                break;
+
+            default:
+                cout << "Pilihan tidak valid!" << endl;
+        }
+
+    } while (pilihan != 5);
+}
+
+
+// =================================
+// PROGRAM TURUNAN 2
+// MONITORING JARINGAN
+// =================================
+
+void monitoringJaringan() {
+    int pilihan;
+
+    do {
+        cout << "\n==================================" << endl;
+        cout << "        MONITORING JARINGAN" << endl;
+        cout << "==================================" << endl;
+        cout << "1. Cek Status Jaringan" << endl;
+        cout << "2. Cek Koneksi Internet" << endl;
+        cout << "3. Informasi Jaringan LAN" << endl;
+        cout << "4. Informasi Jaringan Wi-Fi" << endl;
+        cout << "5. Kembali ke Menu Utama" << endl;
+        cout << "Pilih Menu: ";
+        cin >> pilihan;
+
+        switch (pilihan) {
+            case 1:
+                cout << "Status jaringan: Aktif" << endl;
+                break;
+
+            case 2:
+                cout << "Status internet: Terhubung" << endl;
+                break;
+
+            case 3:
+                cout << "LAN merupakan jaringan lokal." << endl;
+                break;
+
+            case 4:
+                cout << "Wi-Fi merupakan jaringan nirkabel." << endl;
+                break;
+
+            case 5:
+                cout << "Kembali ke menu utama..." << endl;
+                break;
+
+            default:
+                cout << "Pilihan tidak valid!" << endl;
+        }
+
+    } while (pilihan != 5);
+}
+
+
+// =================================
+// PROGRAM INDUK
+// MENU UTAMA
+// =================================
+
+int main() {
+    int pilihan;
+
+    do {
+        cout << "\n========================================" << endl;
+        cout << "    SISTEM MANAJEMEN JARINGAN SEKOLAH" << endl;
+        cout << "========================================" << endl;
+        cout << "1. Data Perangkat Jaringan" << endl;
+        cout << "2. Monitoring Jaringan" << endl;
+        cout << "3. Data Ruangan / Gedung" << endl;
+        cout << "4. Informasi Pengguna Jaringan" << endl;
+        cout << "5. Keluar" << endl;
+        cout << "========================================" << endl;
+        cout << "Pilih Menu: ";
+        cin >> pilihan;
+
+        switch (pilihan) {
+            case 1:
+                dataPerangkat();
+                break;
+
+            case 2:
+                monitoringJaringan();
+                break;
+
+            case 3:
+                cout << "\nDATA RUANGAN SEKOLAH" << endl;
+                cout << "Gedung 1 : Ruang LAB" << endl;
+                cout << "Gedung 2 : Ruang TU" << endl;
+                cout << "Gedung 2 : ABSORMART" << endl;
+                break;
+
+            case 4:
+                cout << "\nINFORMASI PENGGUNA JARINGAN" << endl;
+                cout << "Pengguna: Siswa, Guru, dan Staff" << endl;
+                break;
+
+            case 5:
+                cout << "\nTerima kasih telah menggunakan sistem!" << endl;
+                break;
+
+            default:
+                cout << "\nPilihan tidak valid!" << endl;
+        }
+
+    } while (pilihan != 5);
+
+    return 0;
+}
